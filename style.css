@@ -1,0 +1,101 @@
+.container{
+    text-align: center;
+    padding-bottom: 200px;
+}
+.con{
+    border:1px solid rgb(180, 180, 180);
+    width:25%;
+    height: 300px;
+    border-color: rgb(180, 180, 180);
+    border-radius: 5px;
+    margin-left: 500px;
+    margin-top: 50px;
+    background-color: rgba(100, 100, 100,0.5);
+    
+    
+    
+}
+.lege{
+    
+   font-weight: bold;
+   text-align: center;
+   margin-top: 30px;
+   padding-top: 10px;
+  
+}
+
+#name{
+    font-family: arial;
+    font-size: 15px;
+    border: 1px solid rgba(180, 180, 180, 0.5);
+    border-radius: 2px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    background-color: lightgrey;
+    
+    
+}
+#lastName{
+    font-family: arial;
+    font-size: 15px;
+    border: 1px solid rgba(180, 180, 180, 0.5);
+    border-radius: 2px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    background-color: lightgrey;
+     
+
+}
+#email{
+     font-family: arial;
+    font-size: 15px;
+    border: 1px solid rgba(180, 180, 180, 0.5);
+    border-radius: 2px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    background-color: lightgrey;
+    margin-left: 20px;
+     
+}
+#phone{
+     font-family: arial;
+    font-size: 15px;
+    border: 1px solid rgba(180, 180, 180, 0.5);
+    border-radius: 2px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    background-color: lightgrey;
+    margin-left: 20px;
+     
+}
+#password{
+     font-family: arial;
+    font-size: 15px;
+    border: 1px solid rgba(180, 180, 180, 0.5);
+    border-radius: 2px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    background-color: lightgrey;
+     
+}
+#address{
+     font-family: arial;
+    font-size: 15px;
+    border: 1px solid rgba(180, 180, 180, 0.5);
+    border-radius: 2px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    background-color: lightgrey;
+    margin-left: 10px;
+     
+
+}
+
+#submit {
+    margin-top: 10px;
+    cursor: pointer; /* Added cursor change on hover */
+}
+
+#submit:hover {
+    background-color:blueviolet ; /* Hover effect */
+}
